@@ -1,0 +1,9 @@
+node_modules/
+dist/
+# copied from node_modules by scripts/copy-wasm.mjs before every dev run and build
+public/mediapipe/
+# working notes: keep the progress records, not the scratch logs
+.ledger/*
+!.ledger/progress.md
+!.ledger/realistic-look-progress.md
+.vercel
